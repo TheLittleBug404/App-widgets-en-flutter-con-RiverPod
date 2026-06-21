@@ -7,6 +7,7 @@ const List<Color> colorList = <Color>[
   Colors.lime,
   Colors.teal,
   Colors.lightBlueAccent,
+  Colors.blueAccent,
 ];
 class AppTheme {
   final int selectedColor;

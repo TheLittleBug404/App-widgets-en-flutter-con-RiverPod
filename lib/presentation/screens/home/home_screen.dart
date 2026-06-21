@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:widgets_app/presentation/screens/home/home_view.dart';
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
@@ -9,6 +10,7 @@ class HomeScreen extends StatelessWidget {
         title: const Text('Widgets + flutter'),
         centerTitle: false,
       ),
+      body: HomeView(),
     );
   }
 }
