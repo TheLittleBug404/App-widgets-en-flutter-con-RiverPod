@@ -18,11 +18,7 @@ class HomeView extends StatelessWidget {
           title: Text(menuItem.title),
           subtitle: Text(menuItem.subTitle),
           onTap: (){
-            // Navigator.of(context).push(
-            //   MaterialPageRoute(
-            //     builder: (context) => ButtonsScreen()
-            //   ),
-            // );
+            //context.pushNamed(CardsScreen.name);
             context.push(menuItem.link);
           },
         );
