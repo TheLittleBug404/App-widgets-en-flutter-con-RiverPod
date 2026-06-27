@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:widgets_app/config/theme/menu/menu_item.dart';
 class HomeView extends StatelessWidget {
   const HomeView({super.key});
@@ -22,7 +23,7 @@ class HomeView extends StatelessWidget {
             //     builder: (context) => ButtonsScreen()
             //   ),
             // );
-            Navigator.pushNamed(context, menuItem.link);
+            context.push(menuItem.link);
           },
         );
       },
