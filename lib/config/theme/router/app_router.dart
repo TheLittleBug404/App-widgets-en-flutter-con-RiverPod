@@ -1,5 +1,5 @@
 import 'package:go_router/go_router.dart';
-import 'package:widgets_app/presentation/screens/screens.dart';
+import 'package:widgets_app/presentation/screens/screen.dart';
 final appRouter = GoRouter(
   routes: [
     GoRoute(
@@ -16,6 +16,11 @@ final appRouter = GoRouter(
       path: '/cards',
       name: CardsScreen.name,
       builder: (context, state) => CardsScreen(),
+    ),
+    GoRoute(
+      path: '/progress',
+      name: ProgressScreen.name,
+      builder: (context,state) => ProgressScreen()
     ),
   ]
 );
