@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
 const List<Color> colorList = <Color>[
-  Colors.blue,
-  Colors.green,
+  Colors.red,
+  Colors.orangeAccent,
   Colors.blueGrey,
   Colors.lime,
   Colors.teal,

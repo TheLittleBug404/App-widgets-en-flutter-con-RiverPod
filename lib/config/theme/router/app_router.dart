@@ -22,5 +22,10 @@ final appRouter = GoRouter(
       name: ProgressScreen.name,
       builder: (context,state) => ProgressScreen()
     ),
+    GoRoute(
+      path: '/snackbars',
+      name: SnackBaarScreen.name,
+      builder: (context,state) => SnackBaarScreen()
+    ),
   ]
 );
