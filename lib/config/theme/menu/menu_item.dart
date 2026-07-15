@@ -1,8 +1,7 @@
-//aca añadiremos las opciones del menu que nosostros crearemos 
+//aca añadiremos las opciones del menu que nosostros crearemos
 import 'package:flutter/material.dart';
 
 class MenuItem {
-
   final String title;
   final String subTitle;
   final String link;
@@ -40,5 +39,11 @@ const appMenuItem = <MenuItem>[
     subTitle: 'Indicadores en pantalla',
     link: '/snackbars',
     icon: Icons.info_outline,
+  ),
+  MenuItem(
+    title: 'Animated Container',
+    subTitle: 'StateFull Widget animado',
+    link: '/animated',
+    icon: Icons.check_box_outline_blank,
   ),
 ];
