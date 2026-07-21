@@ -52,4 +52,10 @@ const appMenuItem = <MenuItem>[
     link: '/ui-controls',
     icon: Icons.gamepad,
   ),
+  MenuItem(
+    title: 'Tutorial de la aplicación ',
+    subTitle: 'Te mostramos paso a paso como funciona esta aplicación',
+    link: '/tutorial',
+    icon: Icons.library_books_outlined,
+  ),
 ];
