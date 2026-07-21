@@ -43,8 +43,8 @@ class _AnimatedScreenState extends State<AnimatedScreen> {
         child: AnimatedContainer(
           duration: const Duration(milliseconds: 400),
           curve: Curves.elasticInOut,
-          width: horizontal < 0 ? 0 : horizontal,
-          height: vertical < 0 ? 0 : vertical,
+          width: horizontal.clamp(50, 400),
+          height:vertical.clamp(50, 400),
           decoration: BoxDecoration(
             color: color,
             borderRadius: BorderRadius.circular(curva < 0 ? 0 : curva)
