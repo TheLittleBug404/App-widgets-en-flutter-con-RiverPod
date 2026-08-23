@@ -1,5 +1,5 @@
 import 'package:go_router/go_router.dart';
-import 'package:widgets_app/presentation/screens/screen.dart';
+import 'package:widgets_app/presentation/screens/screens.dart';
 
 final appRouter = GoRouter(
   routes: [
@@ -7,6 +7,11 @@ final appRouter = GoRouter(
       path: '/',
       name: HomeScreen.name,
       builder: (context, state) => HomeScreen(),
+    ),
+    GoRoute(
+      path: '/counter-riverpod',//este link debe ser igual al de menuitem
+      name: CounterScreen.name,
+      builder: (context,state) => CounterScreen()
     ),
     GoRoute(
       path: '/buttons',
@@ -43,5 +48,15 @@ final appRouter = GoRouter(
       name: AppTutorialScreen.name,
       builder: (context, state) => AppTutorialScreen(),
     ),
+    GoRoute(
+      path: '/infinite-scroll',
+      name: InfiniteScrollScreen.name,
+      builder: (context, state) => InfiniteScrollScreen(),
+    ),
+    GoRoute(
+      path: '/themes',
+      name: ThemesScreen.name,
+      builder: (context,state) => ThemesScreen(),
+    )
   ],
 );

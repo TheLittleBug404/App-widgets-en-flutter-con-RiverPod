@@ -22,6 +22,8 @@ class AppTheme {
     //esta propiedad sera para todos nuestros appBar
     appBarTheme: AppBarTheme(
       centerTitle: true,
+      backgroundColor: colorList[selectedColor],
+      foregroundColor: Colors.white,
     ) 
   );
 }
